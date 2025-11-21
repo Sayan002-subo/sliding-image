@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: #F1F4FD;
+
+}
+
+.container{
+    max-width: 1200px;
+    width: 95%;
+}
+.image{
+    display: grid;
+    gap: 18px;
+    font-size: 0;
+    overflow: auto;
+    scrollbar-width: none;
+    grid-template-columns: repeat(10, 1fr);
+    margin-bottom: 30px;
+}
+
+.image::-webkit-scrollbar{
+    display: none;
+}
+
+.newimg{
+    width: 225px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.scrollbar{
+    height: 24px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.scrollbar-track{
+    height: 2px;
+    width: 100%;
+    background: #ccc;
+    position: relative;
+    border-radius: 4px;
+}
+
+.scrollbar:hover .scrollbar-track{
+    height: 4px;
+
+}
+.scrollbar .scrollbar-thump{
+    height: 100%;
+    width: 50%;
+    position: absolute;
+    background: black;
+    border-radius: inherit;
+    cursor: grab;
+}
+
+.scrollbar .scrollbar-thump:active{
+    cursor: grabbing;
+    height: 8px;
+    top: -2px;
+    
+}
+
+.scrollbar .scrollbar-thump::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: -10px;
+    bottom: -10px;
+
+}
+.left{
+    height: 30px;
+    width: 30px;
+    color: #fff;
+    background-color: yellow;
+    cursor: pointer;
+}
+.right{
+    height: 30px;
+    width: 30px;
+    color: #fff;
+    background-color: yellow;
+    cursor: pointer;
+    position: absolute;
+    margin-top: 20px;
+    margin-left: 1170px;
+}
+
